@@ -239,6 +239,28 @@ img {
     display: inline-block;
 }
 
+.hero-name {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    display: inline-block;
+}
+
+.hero-name::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 40px;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 2px;
+}
+
 .hero-tagline {
     font-size: 1.25rem;
     font-weight: 600;
@@ -596,6 +618,27 @@ section {
     to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes cardReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes iconPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    100% { left: 150%; }
+}
+
 .papers-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -607,15 +650,62 @@ section {
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 28px 24px;
-    transition: var(--transition);
     display: flex;
     flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    transition: 
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.35s ease,
+        box-shadow 0.45s ease,
+        background 0.35s ease;
+}
+
+.paper-card.visible {
+    animation: cardReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Stagger delays set via JS */
+.paper-card:nth-child(1).visible { animation-delay: 0.05s; }
+.paper-card:nth-child(2).visible { animation-delay: 0.12s; }
+.paper-card:nth-child(3).visible { animation-delay: 0.19s; }
+.paper-card:nth-child(4).visible { animation-delay: 0.26s; }
+.paper-card:nth-child(5).visible { animation-delay: 0.33s; }
+.paper-card:nth-child(6).visible { animation-delay: 0.40s; }
+
+/* Shine sweep on hover */
+.paper-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(103, 250, 17, 0.08),
+        transparent
+    );
+    transition: none;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.paper-card:hover::before {
+    animation: shine 0.85s ease forwards;
 }
 
 .paper-card:hover {
-    border-color: var(--border-hover);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 30px rgba(103, 250, 17, 0.1);
+    border-color: var(--primary);
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.35),
+        0 0 0 1px rgba(103, 250, 17, 0.25),
+        0 0 30px rgba(103, 250, 17, 0.12);
+    background: linear-gradient(160deg, var(--bg-card) 0%, rgba(103, 250, 17, 0.04) 100%);
 }
 
 .paper-icon {
@@ -629,11 +719,31 @@ section {
     justify-content: center;
     font-size: 1.4rem;
     margin-bottom: 18px;
+    position: relative;
+    z-index: 2;
+    transition: 
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.paper-card:hover .paper-icon {
+    transform: scale(1.12) rotate(-4deg);
+    background: var(--primary);
+    color: #0c0f14;
+    box-shadow: 0 8px 20px rgba(103, 250, 17, 0.35);
 }
 
 .paper-card h4 {
     font-size: 1.05rem;
     margin-bottom: 8px;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+}
+
+.paper-card:hover h4 {
+    color: var(--primary-light);
 }
 
 .paper-card p {
@@ -641,6 +751,8 @@ section {
     font-size: 0.9rem;
     margin-bottom: 16px;
     flex-grow: 1;
+    position: relative;
+    z-index: 2;
 }
 
 .paper-meta {
@@ -649,11 +761,37 @@ section {
     font-size: 0.8rem;
     color: var(--text-muted);
     margin-bottom: 18px;
+    position: relative;
+    z-index: 2;
 }
 
 .paper-meta i {
     margin-right: 4px;
     color: var(--primary);
+}
+
+/* Animated download button on cards */
+.paper-card .download-btn {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    transition: 
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease;
+}
+
+.paper-card:hover .download-btn {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(103, 250, 17, 0.4);
+}
+
+.paper-card .download-btn i {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.paper-card:hover .download-btn i {
+    transform: translateY(2px);
+    animation: iconPulse 0.8s ease infinite;
 }
 
 .upload-note {

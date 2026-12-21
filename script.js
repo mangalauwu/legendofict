@@ -173,6 +173,37 @@ document.addEventListener('DOMContentLoaded', () => {
     slideshow.addEventListener('mouseenter', () => clearInterval(slideInterval));
     slideshow.addEventListener('mouseleave', startInterval);
 
+    // ========== Paper Card Animations (Intersection Observer) ==========
+    function animatePaperCards(container) {
+        const cards = container.querySelectorAll('.paper-card');
+        cards.forEach(card => {
+            card.classList.remove('visible');
+            // Force reflow so animation can replay
+            void card.offsetWidth;
+        });
+        // Stagger via animation-delay already in CSS; just add visible
+        requestAnimationFrame(() => {
+            cards.forEach((card, i) => {
+                setTimeout(() => card.classList.add('visible'), i * 70);
+            });
+        });
+    }
+
+    // Observe resources section – animate when scrolled into view
+    const resourcesSection = document.getElementById('resources');
+    if (resourcesSection) {
+        const resourcesObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const activeTab = document.querySelector('.tab-content.active');
+                    if (activeTab) animatePaperCards(activeTab);
+                    resourcesObserver.unobserve(entry.target); // only once on first view
+                }
+            });
+        }, { threshold: 0.15 });
+        resourcesObserver.observe(resourcesSection);
+    }
+
     // ========== Resource Tabs ==========
     const tabBtns = document.querySelectorAll('.tab-btn');
     const tabContents = document.querySelectorAll('.tab-content');
@@ -185,7 +216,11 @@ document.addEventListener('DOMContentLoaded', () => {
             tabContents.forEach(c => c.classList.remove('active'));
 
             btn.classList.add('active');
-            document.getElementById(tabId).classList.add('active');
+            const activeContent = document.getElementById(tabId);
+            activeContent.classList.add('active');
+
+            // Re-play card entrance animations on tab switch
+            animatePaperCards(activeContent);
         });
     });
 
