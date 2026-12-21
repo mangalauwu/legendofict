@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced Level ICT Resources - Model Papers, Past Papers, Marking Schemes, Video Lessons by an experienced ICT Teacher">
+    <title>LegendofICT | Advanced Level ICT Resources & Lessons</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fas fa-laptop-code"></i></span>
+                <span class="logo-text">Legend<span class="accent">ofICT</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#videos" class="nav-link">Video Lessons</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-layout">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="brand-name">Legend<span class="accent">ofICT</span></span>
+                    </h1>
+                    <p class="hero-tagline">Master Advanced Level ICT</p>
+                    <p class="hero-subtitle">
+                        Comprehensive resources, model papers, past papers, marking schemes & high-quality video lessons for A/L and O/L ICT students.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#resources" class="btn btn-primary">
+                            <i class="fas fa-book-open"></i> Explore Resources
+                        </a>
+                        <a href="#videos" class="btn btn-outline">
+                            <i class="fas fa-play-circle"></i> Watch Lessons
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Papers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Video Lessons</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years Teaching</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small Photo Slideshow on Home -->
+                <div class="hero-slideshow">
+                    <div class="hero-slide-container">
+                        <div class="hero-slide active">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=480&fit=crop" alt="ICT Teacher">
+                        </div>
+                        <div class="hero-slide">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=480&fit=crop" alt="Classroom teaching">
+                        </div>
+                        <div class="hero-slide">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=480&fit=crop" alt="Coding workshop">
+                        </div>
+                        <div class="hero-slide">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=480&fit=crop" alt="Online teaching">
+                        </div>
+                        <div class="hero-slide-dots" id="heroSlideDots"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section with Slideshow -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Meet Your ICT Mentor</h2>
+                <p class="section-desc">Passionate educator dedicated to making ICT simple, practical and exam-focused for every student.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-slideshow">
+                    <div class="slideshow-container">
+                        <div class="slide active">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=700&fit=crop" alt="ICT Teacher in classroom">
+                            <div class="slide-caption">Teaching Advanced Level ICT</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=700&fit=crop" alt="Teacher with students">
+                            <div class="slide-caption">Interactive Classroom Sessions</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=700&fit=crop" alt="Coding workshop">
+                            <div class="slide-caption">Practical Coding Workshops</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=700&fit=crop" alt="Online teaching">
+                            <div class="slide-caption">Online Live Classes</div>
+                        </div>
+                        <!-- Navigation arrows -->
+                        <button class="slide-btn prev" id="prevSlide" aria-label="Previous slide">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slide-btn next" id="nextSlide" aria-label="Next slide">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <!-- Dots -->
+                        <div class="slide-dots" id="slideDots"></div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h3>Hello, I'm an ICT Educator</h3>
+                    <p>
+                        With over a decade of experience teaching Information & Communication Technology at Advanced Level and Ordinary Level, I specialize in helping students achieve outstanding results through clear explanations, practical examples, and exam-oriented guidance.
+                    </p>
+                    <p>
+                        My teaching approach combines strong theoretical foundations with real-world applications in programming, databases, networking, web development, and emerging technologies.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong>A/L & O/L Specialist</strong>
+                                <span>Focused curriculum coverage</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <strong>Hands-on Learning</strong>
+                                <span>Practical coding & projects</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <strong>Proven Results</strong>
+                                <span>High student success rates</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-video"></i>
+                            <div>
+                                <strong>Video Lessons</strong>
+                                <span>Anytime, anywhere learning</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Study Materials</span>
+                <h2 class="section-title">Downloadable Papers & Schemes</h2>
+                <p class="section-desc">Access carefully curated model papers, past papers and detailed marking schemes for both Advanced Level and Ordinary Level ICT.</p>
+            </div>
+
+            <!-- Resource Tabs -->
+            <div class="resource-tabs">
+                <button class="tab-btn active" data-tab="al-model">A/L Model Papers</button>
+                <button class="tab-btn" data-tab="al-past">A/L Past Papers</button>
+                <button class="tab-btn" data-tab="al-marking">A/L Marking Schemes</button>
+                <button class="tab-btn" data-tab="ol-model">O/L Model Papers</button>
+                <button class="tab-btn" data-tab="ol-past">O/L Past Papers</button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content active" id="al-model">
+                <div class="papers-grid">
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>A/L ICT Model Paper 2025 - Paper I</h4>
+                        <p>Multiple Choice Questions covering full syllabus</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2025</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-model-2025-p1.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>A/L ICT Model Paper 2025 - Paper II</h4>
+                        <p>Structured & Essay type questions with marking guidelines</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2025</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-model-2025-p2.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>A/L ICT Model Paper 2024 - Full Set</h4>
+                        <p>Complete model paper set with answer key</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2024</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-model-2024-full.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>A/L ICT Unit Test Papers</h4>
+                        <p>Topic-wise model questions for continuous assessment</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2024-25</span>
+                            <span><i class="fas fa-file"></i> ZIP</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-unit-tests.zip">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="al-past">
+                <div class="papers-grid">
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>A/L ICT Past Paper 2023</h4>
+                        <p>Official past paper with all questions</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-past-2023.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>A/L ICT Past Paper 2022</h4>
+                        <p>Complete official examination paper</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-past-2022.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>A/L ICT Past Paper 2021</h4>
+                        <p>Official past paper for practice</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2021</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-past-2021.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>A/L ICT Past Papers Collection</h4>
+                        <p>2018 - 2023 complete collection</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2018-23</span>
+                            <span><i class="fas fa-file"></i> ZIP</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-past-collection.zip">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="al-marking">
+                <div class="papers-grid">
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-check-double"></i></div>
+                        <h4>A/L ICT Marking Scheme 2023</h4>
+                        <p>Detailed official marking scheme</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-ms-2023.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-check-double"></i></div>
+                        <h4>A/L ICT Marking Scheme 2022</h4>
+                        <p>Complete answer key with explanations</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-ms-2022.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-check-double"></i></div>
+                        <h4>A/L ICT Marking Scheme 2021</h4>
+                        <p>Official marking guidelines</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2021</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-ms-2021.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-check-double"></i></div>
+                        <h4>A/L ICT Marking Schemes Bundle</h4>
+                        <p>All marking schemes 2019-2023</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2019-23</span>
+                            <span><i class="fas fa-file"></i> ZIP</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="al-ms-bundle.zip">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="ol-model">
+                <div class="papers-grid">
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>O/L ICT Model Paper 2025</h4>
+                        <p>Full model paper based on latest syllabus</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2025</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-model-2025.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>O/L ICT Model Paper 2024</h4>
+                        <p>Practice model paper with answers</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2024</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-model-2024.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h4>O/L ICT Term Test Papers</h4>
+                        <p>School-based assessment model papers</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2024-25</span>
+                            <span><i class="fas fa-file"></i> ZIP</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-term-tests.zip">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="ol-past">
+                <div class="papers-grid">
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>O/L ICT Past Paper 2023</h4>
+                        <p>Official past examination paper</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-past-2023.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>O/L ICT Past Paper 2022</h4>
+                        <p>Complete official paper for practice</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-file"></i> PDF</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-past-2022.pdf">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                    <div class="paper-card">
+                        <div class="paper-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>O/L ICT Past Papers Collection</h4>
+                        <p>2019 - 2023 past papers bundle</p>
+                        <div class="paper-meta">
+                            <span><i class="fas fa-calendar"></i> 2019-23</span>
+                            <span><i class="fas fa-file"></i> ZIP</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-primary download-btn" data-file="ol-past-collection.zip">
+                            <i class="fas fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="upload-note">
+                <i class="fas fa-info-circle"></i>
+                <p><strong>Teacher Note:</strong> Replace the download links with your actual PDF/ZIP file paths. Place your papers in a <code>/papers/</code> folder and update the <code>href</code> attributes accordingly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Lessons Section -->
+    <section class="videos" id="videos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Video Lessons</span>
+                <h2 class="section-title">Learn with Video Tutorials</h2>
+                <p class="section-desc">High-quality YouTube lessons covering the complete A/L & O/L ICT syllabus. Click any video to watch directly on this site.</p>
+            </div>
+
+            <div class="video-filters">
+                <button class="filter-btn active" data-filter="all">All Lessons</button>
+                <button class="filter-btn" data-filter="al">A/L ICT</button>
+                <button class="filter-btn" data-filter="ol">O/L ICT</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+                <button class="filter-btn" data-filter="database">Database</button>
+            </div>
+
+            <div class="videos-grid" id="videosGrid">
+                <!-- Video 1 -->
+                <div class="video-card" data-category="al programming">
+                    <div class="video-thumbnail" data-video-id="dQw4w9WgXcQ">
+                        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Introduction to Python Programming">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">15:42</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">A/L • Programming</span>
+                        <h4>Introduction to Python for A/L ICT</h4>
+                        <p>Learn the fundamentals of Python programming required for Advanced Level ICT.</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card" data-category="al database">
+                    <div class="video-thumbnail" data-video-id="HXV3zeQKqGY">
+                        <img src="https://img.youtube.com/vi/HXV3zeQKqGY/hqdefault.jpg" alt="SQL Database Tutorial">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">48:20</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">A/L • Database</span>
+                        <h4>SQL & Relational Databases Explained</h4>
+                        <p>Complete guide to database concepts, ER diagrams and SQL queries for exams.</p>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card" data-category="ol">
+                    <div class="video-thumbnail" data-video-id="PkZNo7MFNFg">
+                        <img src="https://img.youtube.com/vi/PkZNo7MFNFg/hqdefault.jpg" alt="HTML Basics">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">22:15</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">O/L • Web</span>
+                        <h4>HTML Fundamentals for O/L ICT</h4>
+                        <p>Build your first web pages with HTML – perfect for Ordinary Level students.</p>
+                    </div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card" data-category="al">
+                    <div class="video-thumbnail" data-video-id="rfscVS0vtbw">
+                        <img src="https://img.youtube.com/vi/rfscVS0vtbw/hqdefault.jpg" alt="Data Structures">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">1:12:05</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">A/L • Theory</span>
+                        <h4>Data Structures & Algorithms Basics</h4>
+                        <p>Understand stacks, queues, trees and searching algorithms for A/L ICT.</p>
+                    </div>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="video-card" data-category="al programming">
+                    <div class="video-thumbnail" data-video-id="8hly31xKli0">
+                        <img src="https://img.youtube.com/vi/8hly31xKli0/hqdefault.jpg" alt="JavaScript Tutorial">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">3:26:42</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">A/L • Programming</span>
+                        <h4>JavaScript Complete Course for Beginners</h4>
+                        <p>Master JavaScript from scratch – essential for web development topics.</p>
+                    </div>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="video-card" data-category="ol">
+                    <div class="video-thumbnail" data-video-id="zOjov-2OZ0E">
+                        <img src="https://img.youtube.com/vi/zOjov-2OZ0E/hqdefault.jpg" alt="Computer Networks">
+                        <div class="play-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">35:18</span>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-tag">O/L • Networks</span>
+                        <h4>Introduction to Computer Networks</h4>
+                        <p>Learn networking basics, topologies and internet concepts for O/L.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-note">
+                <i class="fas fa-youtube"></i>
+                <p><strong>How to add your videos:</strong> Replace the <code>data-video-id</code> with your YouTube video ID and update the thumbnail URL and titles. The videos will play embedded on this website.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close video">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-video-wrapper">
+                <iframe id="videoIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-desc">Have questions about classes, resources or need guidance? Reach out anytime.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>your.email@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone / WhatsApp</h4>
+                            <p>+94 XX XXX XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Your City, Sri Lanka</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-youtube"></i></div>
+                        <div>
+                            <h4>YouTube Channel</h4>
+                            <p><a href="https://youtube.com" target="_blank" rel="noopener">Subscribe for more lessons</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="general">General Inquiry</option>
+                            <option value="classes">About Classes</option>
+                            <option value="resources">Resources / Papers</option>
+                            <option value="videos">Video Lessons</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon"><i class="fas fa-laptop-code"></i></span>
+                        <span class="logo-text">Legend<span class="accent">ofICT</span></span>
+                    </a>
+                    <p>Empowering students to excel in Information & Communication Technology through quality resources and expert guidance.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#videos">Video Lessons</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#resources">A/L Model Papers</a></li>
+                        <li><a href="#resources">A/L Past Papers</a></li>
+                        <li><a href="#resources">Marking Schemes</a></li>
+                        <li><a href="#resources">O/L Papers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Me</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LegendofICT. All rights reserved. | Designed for Advanced Level ICT Students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
